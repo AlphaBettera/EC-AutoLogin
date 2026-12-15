@@ -1,7 +1,7 @@
 # EC-AutoLogin
 EasyConnect AutoLogin
 
-ds+glm5.3flash完成，一开始采用ds4.0flash，提出要帮我做一个50m的exe，我提出要做一个简洁的，好像也没有很简洁的方法，然后换成glm，一次读取上下文就给出了最优方案。
+dsh+glm5.3flash完成，一开始采用ds4.0flash，提出要帮我做一个50m的exe；我希望要做一个简洁的，ds好像也没有很简洁的方法，然后换成glm，一次读取上下文就给出了最优方案。
 
 单文件、约 6KB 纯文本，Windows 10 系统原生支持，无需安装任何软件。 功能：等待 EasyConnect 登录窗口出现 → 等 1.5 秒（让账号密码自动填充）→ 自动点击"登录"按钮一次 → 退出。
 
